@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>Komunalinės paslaugos | Savitarna</title>
+  <link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
+</head>
+<body data-theme="public">
+  <a class="skip-link" href="#main">Pereiti prie turinio</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a href="#home" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><path d="M8 27C8 14 19 8 32 8c0 13-7 24-20 24H8Z" fill="currentColor"/><path d="m9 31 16-16" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="brand-text">komunalinės<span class="brand-sub">PASLAUGOS</span></span></a>
+      <span id="workspace-label" class="workspace-label" hidden></span>
+      <div id="account" class="account"></div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside>
+      <div class="nav-inner">
+        <div class="nav-title" id="nav-title">SAVITARNA</div>
+        <nav id="nav" aria-label="Pagrindinis meniu"></nav>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1"><p>Kraunama...</p></main>
+  </div>
+  <footer>
+    <div class="footer-inner">
+      <strong>Komunalinės paslaugos</strong>
+      <a href="#contacts">Kontaktai</a>
+    </div>
+  </footer>
+  <dialog id="modal">
+    <div class="modal-head">
+      <h2 id="modal-title"></h2>
+      <button class="quiet" id="close-modal" aria-label="Uždaryti">✕</button>
+    </div>
+    <div id="modal-body"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

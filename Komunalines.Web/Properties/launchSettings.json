@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Komunalines.Web": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5080",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "KOM_DEMO": "1"
+      }
+    }
+  }
+}

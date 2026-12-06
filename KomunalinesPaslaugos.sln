@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Komunalines.Core", "Komunalines.Core\Komunalines.Core.csproj", "{522BC0A4-2B6D-4D89-AE30-BC81F3B1A111}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Komunalines.Web", "Komunalines.Web\Komunalines.Web.csproj", "{522BC0A4-2B6D-4D89-AE30-BC81F3B1A222}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Komunalines.Tests", "Komunalines.Tests\Komunalines.Tests.csproj", "{522BC0A4-2B6D-4D89-AE30-BC81F3B1A333}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A111}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A111}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A111}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A111}.Release|Any CPU.Build.0 = Release|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A222}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A222}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A222}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A222}.Release|Any CPU.Build.0 = Release|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522BC0A4-2B6D-4D89-AE30-BC81F3B1A333}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
